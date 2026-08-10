@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="screenshots/icon.png" width="50">
+</p>
+
 # GammaOrganizer
 
 Editor for the WorldsPlayer "gamma" files (`gamma.avatars`,
