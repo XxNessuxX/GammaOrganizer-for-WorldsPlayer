@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="screenshots/icon.png" width="50">
+  <img src="screenshots/gammaorganizer.png" width="50">
 </p>
 
 # GammaOrganizer
